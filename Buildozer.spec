@@ -6,7 +6,7 @@ source.dir = .
 source.include_exts = py,png,jpg,jpeg,wav,mp3,ogg,ttf,atlas,json
 version = 0.1
 
-# Change 'pygame' to 'kivy' if your game is built with Kivy
+# Ensure 'pygame' matches the library your main.py uses
 requirements = python3,pygame
 
 orientation = portrait
